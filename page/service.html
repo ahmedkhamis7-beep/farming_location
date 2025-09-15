@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="icon" type="image/png" href="../images/البن.jpeg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+        <link rel="stylesheet" href="contact.html">
+        <link rel="stylesheet" href="service.html">
+        <link rel="stylesheet" href="about.html">
+        <link rel="stylesheet" href="index.html">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .gallery-title {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .gallery-subtitle {
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+        .card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-title {
+            font-weight: 600;
+            color: #333;
+        }
+        .card-text {
+            color: #666;
+        }
+        .footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            text-align: center;
+        }
+        .img-placeholder {
+            background: linear-gradient(45deg, #6c757d, #a0a0a0);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        .search-box {
+            max-width: 500px;
+            margin: 0 auto 30px;
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container">
+            <h1 class="gallery-title">معرض الصور</h1>
+            <p class="gallery-subtitle">استكشف مجموعة الصور الخاصة بنا</p>
+            
+            <div class="search-box">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="ابحث في الصور...">
+                    <button class="btn btn-light" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>الصور المميزة</h2>
+            <div class="dropdown">
+                <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                    ترتيب حسب
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">الأحدث</a></li>
+                    <li><a class="dropdown-item" href="#">الأكثر مشاهدة</a></li>
+                    <li><a class="dropdown-item" href="#">الأعلى تقييماً</a></li>
+                </ul>
+            </div>
+        </div>
+
+        
+        <div class="row">
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP (1).jpg"></div>
+                    <div class="card-body">
+                        <h5 class="card-title"> </h5>
+                        <p class="card-text">.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">  </small>
+                            <span class="badge bg-primary"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP (2).webp"></div>
+                    <div class="card-body">
+                        <h5 class="card-title"></h5>
+                        <p class="card-text"></p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">  </small>
+                            <span class="badge bg-success"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP (3).webp"></div>
+                    <div class="card-body">
+                        <h5 class="card-title"> </h5>
+                        <p class="card-text">.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">  </small>
+                            <span class="badge bg-warning text-dark"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP (4).webp"></div>
+                    <div class="card-body">
+                        <h5 class="card-title"> </h5>
+                        <p class="card-text"> .</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">  </small>
+                            <span class="badge bg-danger"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP (5).webp"></div>
+                    <div class="card-body">
+                        <h5 class="card-title">...</h5>
+                        <p class="card-text">.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted"> </small>
+                            <span class="badge bg-info"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <div class="img-placeholder"> <img src="../images/OIP.jpg"></div>
+                    <div class="card-body">
+                        <h5 class="card-title"> </h5>
+                        <p class="card-text"> .</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted"> </small>
+                            <span class="badge bg-dark"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="card">
+                <div class="img-placeholder"> <img src="../images/حكم_وأقوال_عن_الزراعة.jpg"></div>
+                <div class="card-body">
+                    <h5 class="card-title"> </h5>
+                    <p class="card-text">.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted"> </small>
+                        <span class="badge bg-dark">فن</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        
+        <nav class="d-flex justify-content-center mt-5">
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#">السابق</a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">التالي</a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025/سبتمبر/14 معرض الصور. جميع الحقوق محفوظة.</p>
+            
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
